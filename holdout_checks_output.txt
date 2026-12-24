@@ -1,0 +1,31 @@
+top 50 noise share BSE open 4.6, NSE open 0.9
+  h 1 EWMA(0.995) -3.09 [-3.75, -2.54]
+  h 1 GARCH -2.11 [-2.60, -1.74]
+  h 1 HAR on range -0.98 [-1.12, -0.84]
+  h 1 Same, no noise layer -0.77 [-0.89, -0.65]
+  h 5 EWMA(0.995) -1.24 [-2.17, -0.51]
+  h 5 GARCH -1.13 [-1.79, -0.64]
+  h 5 HAR on range -0.75 [-1.01, -0.51]
+  h 5 Same, no noise layer -0.36 [-0.47, -0.25]
+rank 51 to 100 noise share BSE open 5.9, NSE open 1.4
+  h 1 EWMA(0.995) -3.16 [-3.86, -2.60]
+  h 1 GARCH -2.43 [-3.05, -1.95]
+  h 1 HAR on range -1.30 [-1.52, -1.08]
+  h 1 Same, no noise layer -1.08 [-1.28, -0.87]
+  h 5 EWMA(0.995) -1.41 [-2.03, -0.90]
+  h 5 GARCH -1.19 [-1.78, -0.70]
+  h 5 HAR on range -0.75 [-0.99, -0.52]
+  h 5 Same, no noise layer -0.44 [-0.57, -0.30]
+rank 101 to 200 noise share BSE open 7.1, NSE open 2.4
+  h 1 EWMA(0.995) -3.61 [-4.30, -3.09]
+  h 1 GARCH -2.83 [-3.40, -2.41]
+  h 1 HAR on range -1.75 [-1.92, -1.59]
+  h 1 Same, no noise layer -1.36 [-1.50, -1.22]
+  h 5 EWMA(0.995) -1.66 [-2.79, -0.88]
+  h 5 GARCH -1.67 [-2.77, -0.95]
+  h 5 HAR on range -0.79 [-0.97, -0.61]
+  h 5 Same, no noise layer -0.55 [-0.66, -0.43]
+without 2020, h 1 {'EWMA(0.995)': np.float64(-2.88), 'GARCH': np.float64(-2.15), 'HAR on range': np.float64(-1.37), 'Same, no noise layer': np.float64(-1.06)}
+without 2020, h 5 {'EWMA(0.995)': np.float64(-0.8), 'GARCH': np.float64(-0.86), 'HAR on range': np.float64(-0.77), 'Same, no noise layer': np.float64(-0.43)}
+BSE open inside the NSE day range, top 200: 86.6%
+gap: median absolute 30.4 bp, sd 66.2 bp, equal opens 0.4%

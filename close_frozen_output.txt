@@ -1,0 +1,145 @@
+F&O whole window 204 treated used 193 control 200 613 2024-07-08 00:00:00 2026-12-24 00:00:00 median turnover cr 194.870326471 31.240735305
+
+ auction NSE close shares at end [0.089 0.084 0.054]
+                         ratio   qlike   x0.01   q0.01  q0.025      fz      R2
+h model                                                                       
+1 EWMA(0.94)            1.0253 -7.1607  0.0099  0.0568  0.1110 -3.1198  0.0000
+  EWMA(0.995)           1.1495 -7.1743  0.0121  0.0560  0.1104 -3.1300  0.0000
+  GARCH                 1.0971 -7.1864  0.0119  0.0557  0.1096 -3.1420  0.0000
+  HAR on range          1.2000 -7.1742  0.0136  0.0559  0.1097 -3.1330  0.0000
+  Other price as truth  1.1447 -7.1788  0.0124  0.0557  0.1101 -3.1283  0.4609
+  Same, no noise layer  1.1645 -7.1877  0.0128  0.0554  0.1088 -3.1459  0.0000
+  Same, own price only  0.9716 -7.2035  0.0096  0.0552  0.1082 -3.1535  0.5797
+  Twin-price model      0.9823 -7.2148  0.0101  0.0549  0.1077 -3.1605  1.6052
+5 EWMA(0.94)            0.8967 -5.6725  0.0063  0.1111  0.2257 -2.4173  0.0000
+  EWMA(0.995)           1.0277 -5.7073  0.0093  0.1050  0.2189 -2.4550  0.0000
+  GARCH                 0.9777 -5.7062  0.0087  0.1062  0.2204 -2.4450  0.0000
+  HAR on range          1.0462 -5.7056  0.0110  0.1049  0.2188 -2.4550  0.0000
+  Other price as truth  1.0208 -5.7140  0.0089  0.1047  0.2183 -2.4589  0.6486
+  Same, no noise layer  1.0372 -5.7127  0.0110  0.1044  0.2180 -2.4598  0.0000
+  Same, own price only  1.0041 -5.7143  0.0100  0.1042  0.2180 -2.4600  0.1320
+  Twin-price model      1.0039 -5.7199  0.0099  0.1040  0.2175 -2.4631  0.6553
+auction NSE close 1 fz EWMA(0.995) -0.976 [-1.445, -0.488] p=0.0001
+auction NSE close 1 fz GARCH -0.590 [-1.087, -0.093] p=0.0117
+auction NSE close 1 fz HAR on range -0.878 [-1.382, -0.329] p=0.0007
+auction NSE close 1 fz Same, no noise layer -0.464 [-0.902, -0.011] p=0.0200
+auction NSE close 1 qlike EWMA(0.995) -0.565 [-0.813, -0.324] p=0.0001
+auction NSE close 1 qlike GARCH -0.396 [-0.616, -0.176] p=0.0006
+auction NSE close 1 qlike HAR on range -0.567 [-0.868, -0.280] p=0.0003
+auction NSE close 1 qlike Same, no noise layer -0.377 [-0.632, -0.125] p=0.0020
+auction NSE close 5 fz EWMA(0.995) -0.330 [-0.853, 0.175] p=0.1087
+auction NSE close 5 fz GARCH -0.740 [-1.635, 0.093] p=0.0540
+auction NSE close 5 fz HAR on range -0.330 [-0.526, -0.123] p=0.0004
+auction NSE close 5 fz Same, no noise layer -0.136 [-0.263, 0.005] p=0.0173
+auction NSE close 5 qlike EWMA(0.995) -0.221 [-0.381, -0.059] p=0.0025
+auction NSE close 5 qlike GARCH -0.239 [-0.438, -0.057] p=0.0098
+auction NSE close 5 qlike HAR on range -0.251 [-0.337, -0.169] p=0.0001
+auction NSE close 5 qlike Same, no noise layer -0.126 [-0.195, -0.049] p=0.0002
+
+ auction BSE close shares at end [0.085 0.089 0.054]
+                         ratio   qlike   x0.01   q0.01  q0.025      fz      R2
+h model                                                                       
+1 EWMA(0.94)            1.0209 -7.2271  0.0104  0.0548  0.1075 -3.1529  0.0000
+  EWMA(0.995)           1.0964 -7.2420  0.0111  0.0536  0.1065 -3.1690  0.0000
+  GARCH                 1.0484 -7.2543  0.0108  0.0533  0.1060 -3.1781  0.0000
+  HAR on range          1.1208 -7.2503  0.0118  0.0532  0.1057 -3.1761  0.0000
+  Other price as truth  1.1005 -7.2381  0.0113  0.0539  0.1064 -3.1534 -0.3697
+  Same, no noise layer  1.0976 -7.2600  0.0117  0.0529  0.1051 -3.1853  0.0000
+  Same, own price only  0.9301 -7.2635  0.0086  0.0529  0.1049 -3.1870  0.2125
+  Twin-price model      0.9285 -7.2743  0.0087  0.0529  0.1044 -3.1924  1.3079
+5 EWMA(0.94)            0.9424 -5.6936  0.0076  0.1096  0.2231 -2.4295  0.0000
+  EWMA(0.995)           1.0267 -5.7263  0.0094  0.1038  0.2169 -2.4655  0.0000
+  GARCH                 0.9764 -5.7282  0.0084  0.1050  0.2183 -2.4576  0.0000
+  HAR on range          1.0268 -5.7256  0.0105  0.1037  0.2169 -2.4647  0.0000
+  Other price as truth  1.0343 -5.7188  0.0096  0.1041  0.2178 -2.4592 -0.6989
+  Same, no noise layer  1.0230 -5.7321  0.0103  0.1034  0.2162 -2.4686  0.0000
+  Same, own price only  0.9929 -5.7326  0.0098  0.1033  0.2163 -2.4683  0.0584
+  Twin-price model      0.9948 -5.7320  0.0097  0.1034  0.2165 -2.4672 -0.0098
+auction BSE close 1 fz EWMA(0.995) -0.741 [-1.150, -0.332] p=0.0003
+auction BSE close 1 fz GARCH -0.451 [-0.924, -0.016] p=0.0291
+auction BSE close 1 fz HAR on range -0.514 [-0.991, -0.060] p=0.0186
+auction BSE close 1 fz Same, no noise layer -0.223 [-0.656, 0.174] p=0.1515
+auction BSE close 1 qlike EWMA(0.995) -0.447 [-0.746, -0.191] p=0.0022
+auction BSE close 1 qlike GARCH -0.276 [-0.493, -0.081] p=0.0069
+auction BSE close 1 qlike HAR on range -0.332 [-0.582, -0.107] p=0.0052
+auction BSE close 1 qlike Same, no noise layer -0.197 [-0.418, 0.003] p=0.0395
+auction BSE close 5 fz EWMA(0.995) -0.069 [-0.459, 0.287] p=0.3492
+auction BSE close 5 fz GARCH -0.393 [-1.035, 0.200] p=0.1144
+auction BSE close 5 fz HAR on range -0.103 [-0.292, 0.092] p=0.1532
+auction BSE close 5 fz Same, no noise layer 0.058 [-0.134, 0.247] p=0.7187
+auction BSE close 5 qlike EWMA(0.995) -0.100 [-0.252, 0.041] p=0.1001
+auction BSE close 5 qlike GARCH -0.066 [-0.238, 0.100] p=0.2167
+auction BSE close 5 qlike HAR on range -0.112 [-0.188, -0.034] p=0.0011
+auction BSE close 5 qlike Same, no noise layer 0.001 [-0.064, 0.070] p=0.5149
+
+ control NSE close shares at end [0.014 0.015 0.013]
+                         ratio   qlike   x0.01   q0.01  q0.025      fz      R2
+h model                                                                       
+1 EWMA(0.94)            0.9981 -6.7200  0.0111  0.0643  0.1286 -2.9842  0.0000
+  EWMA(0.995)           0.9704 -6.7379  0.0100  0.0658  0.1302 -2.9690  0.0000
+  GARCH                 0.9809 -6.7391  0.0106  0.0643  0.1285 -2.9849  0.0000
+  HAR on range          1.0460 -6.7570  0.0123  0.0642  0.1273 -2.9967  0.0000
+  Other price as truth  0.9688 -6.7369  0.0099  0.0659  0.1303 -2.9679 -0.1374
+  Same, no noise layer  1.0307 -6.7620  0.0121  0.0637  0.1264 -3.0062  0.0000
+  Same, own price only  0.9902 -6.7621  0.0110  0.0636  0.1263 -3.0069 -0.0173
+  Twin-price model      0.9905 -6.7624  0.0111  0.0636  0.1263 -3.0071  0.0016
+5 EWMA(0.94)            1.0226 -5.1146  0.0105  0.1420  0.2857 -2.1730  0.0000
+  EWMA(0.995)           1.0118 -5.1443  0.0099  0.1402  0.2840 -2.1890  0.0000
+  GARCH                 1.0126 -5.1391  0.0100  0.1415  0.2844 -2.1806  0.0000
+  HAR on range          1.0667 -5.1389  0.0117  0.1428  0.2858 -2.1741  0.0000
+  Other price as truth  1.0117 -5.1439  0.0100  0.1402  0.2840 -2.1894 -0.0342
+  Same, no noise layer  1.0639 -5.1446  0.0116  0.1418  0.2837 -2.1829  0.0000
+  Same, own price only  1.0568 -5.1448  0.0115  0.1418  0.2836 -2.1834 -0.0168
+  Twin-price model      1.0569 -5.1448  0.0115  0.1418  0.2836 -2.1834 -0.0153
+control NSE close 1 fz EWMA(0.995) -1.282 [-1.733, -0.849] p=0.0001
+control NSE close 1 fz GARCH -0.744 [-1.231, -0.236] p=0.0009
+control NSE close 1 fz HAR on range -0.347 [-0.544, -0.151] p=0.0003
+control NSE close 1 fz Same, no noise layer -0.030 [-0.123, 0.057] p=0.2560
+control NSE close 1 qlike EWMA(0.995) -0.363 [-0.482, -0.257] p=0.0001
+control NSE close 1 qlike GARCH -0.346 [-0.490, -0.201] p=0.0001
+control NSE close 1 qlike HAR on range -0.080 [-0.126, -0.035] p=0.0004
+control NSE close 1 qlike Same, no noise layer -0.006 [-0.037, 0.024] p=0.3406
+control NSE close 5 fz EWMA(0.995) 0.256 [-1.064, 1.661] p=0.6573
+control NSE close 5 fz GARCH -0.127 [-0.707, 0.477] p=0.3454
+control NSE close 5 fz HAR on range -0.426 [-0.642, -0.215] p=0.0001
+control NSE close 5 fz Same, no noise layer -0.022 [-0.072, 0.020] p=0.1802
+control NSE close 5 qlike EWMA(0.995) -0.009 [-0.309, 0.300] p=0.4833
+control NSE close 5 qlike GARCH -0.112 [-0.404, 0.167] p=0.2254
+control NSE close 5 qlike HAR on range -0.115 [-0.169, -0.065] p=0.0001
+control NSE close 5 qlike Same, no noise layer -0.003 [-0.013, 0.006] p=0.2574
+
+ control BSE close shares at end [0.016 0.014 0.013]
+                         ratio   qlike   x0.01   q0.01  q0.025      fz      R2
+h model                                                                       
+1 EWMA(0.94)            0.9972 -6.7199  0.0114  0.0645  0.1286 -2.9841  0.0000
+  EWMA(0.995)           0.9663 -6.7391  0.0100  0.0659  0.1302 -2.9687  0.0000
+  GARCH                 0.9761 -6.7390  0.0106  0.0643  0.1283 -2.9867  0.0000
+  HAR on range          1.0416 -6.7590  0.0120  0.0641  0.1270 -3.0005  0.0000
+  Other price as truth  0.9680 -6.7401  0.0104  0.0659  0.1302 -2.9679  0.1305
+  Same, no noise layer  1.0267 -6.7637  0.0115  0.0636  0.1260 -3.0093  0.0000
+  Same, own price only  0.9834 -6.7637  0.0104  0.0636  0.1261 -3.0092 -0.0155
+  Twin-price model      0.9837 -6.7650  0.0105  0.0635  0.1260 -3.0098  0.1354
+5 EWMA(0.94)            1.0223 -5.1174  0.0106  0.1420  0.2858 -2.1731  0.0000
+  EWMA(0.995)           1.0103 -5.1468  0.0099  0.1401  0.2835 -2.1908  0.0000
+  GARCH                 1.0105 -5.1405  0.0104  0.1417  0.2845 -2.1803  0.0000
+  HAR on range          1.0657 -5.1413  0.0119  0.1426  0.2853 -2.1758  0.0000
+  Other price as truth  1.0103 -5.1472  0.0097  0.1401  0.2836 -2.1904  0.0327
+  Same, no noise layer  1.0630 -5.1468  0.0115  0.1416  0.2833 -2.1842  0.0000
+  Same, own price only  1.0554 -5.1470  0.0112  0.1416  0.2832 -2.1848 -0.0193
+  Twin-price model      1.0552 -5.1475  0.0111  0.1416  0.2832 -2.1849  0.0180
+control BSE close 1 fz EWMA(0.995) -1.385 [-1.826, -0.976] p=0.0001
+control BSE close 1 fz GARCH -0.774 [-1.256, -0.247] p=0.0003
+control BSE close 1 fz HAR on range -0.311 [-0.582, -0.050] p=0.0122
+control BSE close 1 fz Same, no noise layer -0.017 [-0.207, 0.150] p=0.4071
+control BSE close 1 qlike EWMA(0.995) -0.385 [-0.489, -0.284] p=0.0001
+control BSE close 1 qlike GARCH -0.386 [-0.544, -0.232] p=0.0001
+control BSE close 1 qlike HAR on range -0.090 [-0.148, -0.036] p=0.0018
+control BSE close 1 qlike Same, no noise layer -0.020 [-0.059, 0.015] p=0.1540
+control BSE close 5 fz EWMA(0.995) 0.272 [-1.029, 1.640] p=0.6721
+control BSE close 5 fz GARCH -0.207 [-0.860, 0.473] p=0.2869
+control BSE close 5 fz HAR on range -0.417 [-0.612, -0.217] p=0.0001
+control BSE close 5 fz Same, no noise layer -0.028 [-0.132, 0.061] p=0.2730
+control BSE close 5 qlike EWMA(0.995) -0.013 [-0.308, 0.293] p=0.4749
+control BSE close 5 qlike GARCH -0.136 [-0.450, 0.163] p=0.1934
+control BSE close 5 qlike HAR on range -0.120 [-0.169, -0.073] p=0.0001
+control BSE close 5 qlike Same, no noise layer -0.012 [-0.028, 0.004] p=0.0770

@@ -5,7 +5,7 @@ from twin_model import *
 def rd(f):
     ex,d=os.path.basename(f)[:3],os.path.basename(f)[4:12]
     try:
-        z=zipfile.ZipFile(f); x=pd.read_csv(z.open(z.namelist()[0]),encoding='latin1',low_memory=False); x.columns=[c.strip() for c in x.columns]
+        z=zipfile.ZipFile(f); x=pd.read_csv(z.open(z.namelist()[0]),encoding='latin1',engine='python',on_bad_lines='skip',index_col=False) if ex=='BSE' and d in('20220207','20220715','20220722') else pd.read_csv(z.open(z.namelist()[0]),encoding='latin1',low_memory=False); x.columns=[c.strip() for c in x.columns]
         if ex=='NSE': x=x[x.SERIES=='EQ']; o=pd.DataFrame({'id':x.SYMBOL.astype(str).str.strip(),'isin':x.ISIN if 'ISIN' in x else None,'tv':x.TOTTRDVAL})
         else: x=x[x.SC_TYPE.astype(str).str.strip()=='Q']; o=pd.DataFrame({'id':x.SC_CODE.astype(int).astype(str),'isin':x.ISIN_CODE if 'ISIN_CODE' in x else None,'tv':x.NET_TURNOV})
         for a,b in zip('ohlcp',('OPEN','HIGH','LOW','CLOSE','PREVCLOSE')): o[a]=pd.to_numeric(x[b],errors='coerce').values.astype('float64')
@@ -14,8 +14,8 @@ def rd(f):
 def load():
     if os.path.exists('data/old.pkl'): return pd.read_pickle('data/old.pkl')
     with ProcessPoolExecutor(4) as e: D=pd.concat([x for x in e.map(rd,sorted(glob.glob('data/old/*.zip')),chunksize=50) if x is not None])
-    N,B=D[D.ex=='NSE'],D[D.ex=='BSE']; k=B.dropna(subset=['isin'])[['id','isin']].drop_duplicates(); k=k[k.isin.astype(str).str.startswith('INE')]; i2c=k.drop_duplicates('isin',keep='last').set_index('isin').id
-    s=N.dropna(subset=['isin'])[['id','isin']].drop_duplicates(); s['code']=s.isin.map(i2c); s2c=s.dropna(subset=['code']).drop_duplicates('id',keep='last').set_index('id').code
+    N,B=D[D.ex=='NSE'],D[D.ex=='BSE']; k=B.dropna(subset=['isin'])[['id','isin']].drop_duplicates(); k=k[k['isin'].astype(str).str.startswith('INE')]; i2c=k.drop_duplicates('isin',keep='last').set_index('isin').id
+    s=N.dropna(subset=['isin'])[['id','isin']].drop_duplicates(); s['code']=s['isin'].map(i2c); s2c=s.dropna(subset=['code']).drop_duplicates('id',keep='last').set_index('id').code
     D=pd.concat([N.assign(key=N.id.map(s2c)),B.assign(key=B.id)]).dropna(subset=['key']); D=D[D.key.isin(set(s2c))].drop_duplicates(['date','ex','key']); D.to_pickle('data/old.pkl'); return D
 def panels(D):
     P={ex:{c:D[D.ex==ex].pivot(index='date',columns='key',values=c) for c in('o','h','l','c','p','tv')} for ex in('NSE','BSE')}
