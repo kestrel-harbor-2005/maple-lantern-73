@@ -1,0 +1,237 @@
+F&O whole window 204 treated used 193 control 200 613 2024-07-08 00:00:00 2026-12-24 00:00:00 median turnover cr 194.870326471 31.240735305
+P1 (np.float64(1.4165424470974908), np.float64(-0.19496851340627225), np.float64(3.237770404861863), np.float64(0.06359364063593641), 83)
+P2 -1.643% [-3.216, -0.020] p=0.0203 n=79
+P3 0.211% [-0.633, 0.982] p=0.6880 n=79
+P4 -0.286% [-0.973, 0.398] p=0.2109 n=79
+Holm P2 VaR99 5d v EWMA raw 0.0203 adj 0.0812
+Holm P1 next-day R2 raw 0.0636 adj 0.1908
+Holm P4 FZ0 5d v EWMA raw 0.2109 adj 0.4218
+Holm P3 VaR99 5d v single raw 0.6880 adj 0.6880
+
+R2 variants
+auction Twin-close filter(0.94) all [ 1.4165e+00 -1.8920e-01  3.2514e+00  6.1200e-02  8.3000e+01] Oct on [ 0.1826 -1.1261  1.566   0.3961 57.    ] Dec 7 on [2.2474e+00 1.5771e+00 2.8731e+00 1.0000e-04 1.3000e+01]
+auction Single-close filter(0.94) all [ 0.5071 -0.3938  1.4839  0.1448 83.    ] Oct on [-0.1525 -0.9838  0.5852  0.6756 57.    ] Dec 7 on [9.9930e-01 3.1940e-01 1.6222e+00 1.0000e-04 1.3000e+01]
+auction MA(1)-GARCH all [ 0.5182 -0.3767  1.4935  0.1448 83.    ] Oct on [-0.1472 -0.9835  0.5687  0.6615 57.    ] Dec 7 on [9.931e-01 3.298e-01 1.618e+00 1.000e-04 1.300e+01]
+control, own shares Twin-close filter(0.94) all [ 1.320e-02 -1.608e-01  1.556e-01  4.597e-01  8.300e+01] Oct on [-0.0774 -0.2774  0.0773  0.7938 57.    ] Dec 7 on [ 0.0998 -0.1278  0.2927  0.2179 13.    ]
+control, own shares Single-close filter(0.94) all [-1.630e-02 -1.682e-01  1.042e-01  6.171e-01  8.300e+01] Oct on [-8.590e-02 -2.683e-01  5.420e-02  8.399e-01  5.700e+01] Dec 7 on [ 0.0268 -0.1709  0.2019  0.406  13.    ]
+control, own shares MA(1)-GARCH all [-1.650e-02 -1.627e-01  1.030e-01  6.170e-01  8.300e+01] Oct on [-8.590e-02 -2.629e-01  5.510e-02  8.408e-01  5.700e+01] Dec 7 on [ 0.0268 -0.1707  0.2027  0.4169 13.    ]
+control, auction shares Twin-close filter(0.94) all [-4.022e-01 -9.536e-01  2.880e-02  9.303e-01  8.300e+01] Oct on [-0.6188 -1.2879 -0.0891  0.9652 57.    ] Dec 7 on [-7.000e-04 -7.360e-01  6.286e-01  5.310e-01  1.300e+01]
+control, auction shares Single-close filter(0.94) all [-0.9731 -1.7496 -0.3613  0.9926 83.    ] Oct on [-1.1322 -2.1368 -0.3318  0.9859 57.    ] Dec 7 on [-0.321  -1.404   0.6392  0.7373 13.    ]
+control, auction shares MA(1)-GARCH all [-0.9691 -1.7106 -0.3725  0.9939 83.    ] Oct on [-1.1301 -2.1448 -0.3382  0.9853 57.    ] Dec 7 on [-0.329  -1.4031  0.628   0.7469 13.    ]
+twin minus single R2 pts 0.9094044294463727 [0.05645521 1.854744  ]
+
+Loss differences in % (negative favours first)
+1 qlike Twin-close filter(0.94) v EWMA(0.94) -0.211% [-0.499, 0.056] p=0.0747 n=83
+1 qlike Twin-close filter(0.94) v Single-close filter(0.94) -0.168% [-0.329, -0.019] p=0.0204 n=83
+1 qlike Twin-close filter(0.94) v MA(1)-GARCH 0.222% [-0.003, 0.440] p=0.9769 n=83
+1 qlike Twin-close filter(0.94) v GARCH 0.125% [-0.214, 0.430] p=0.7782 n=83
+1 qlike Twin-close filter(0.97) v EWMA(0.97) -0.191% [-0.438, 0.053] p=0.0666 n=83
+1 qlike Twin-close filter(0.995) v EWMA(0.995) -0.305% [-0.595, -0.004] p=0.0200 n=83
+1 qlike Twin-close filter(0.995) v MA(1)-GARCH -0.042% [-0.280, 0.194] p=0.3753 n=83
+1 qlike Twin-close filter(0.97) v GARCH -0.083% [-0.386, 0.206] p=0.2874 n=83
+1 qlike Twin-close filter(0.97) v Single-close filter(0.97) -0.173% [-0.331, -0.022] p=0.0168 n=83
+1 q0.01 Twin-close filter(0.94) v EWMA(0.94) -0.581% [-1.432, 0.390] p=0.1063 n=83
+1 q0.01 Twin-close filter(0.94) v Single-close filter(0.94) -0.583% [-1.166, -0.036] p=0.0249 n=83
+1 q0.01 Twin-close filter(0.94) v MA(1)-GARCH 1.644% [0.331, 2.842] p=0.9972 n=83
+1 q0.01 Twin-close filter(0.94) v GARCH 1.431% [0.014, 2.748] p=0.9853 n=83
+1 q0.01 Twin-close filter(0.97) v EWMA(0.97) -0.610% [-1.403, 0.334] p=0.0739 n=83
+1 q0.01 Twin-close filter(0.995) v EWMA(0.995) -0.985% [-2.243, 0.329] p=0.0651 n=83
+1 q0.01 Twin-close filter(0.995) v MA(1)-GARCH -0.232% [-2.574, 1.798] p=0.4037 n=83
+1 q0.01 Twin-close filter(0.97) v GARCH 0.043% [-1.250, 1.331] p=0.5222 n=83
+1 q0.01 Twin-close filter(0.97) v Single-close filter(0.97) -0.598% [-1.072, -0.120] p=0.0056 n=83
+1 q0.05 Twin-close filter(0.94) v EWMA(0.94) -0.738% [-1.893, 0.307] p=0.0988 n=83
+1 q0.05 Twin-close filter(0.94) v Single-close filter(0.94) -0.426% [-1.140, 0.284] p=0.1223 n=83
+1 q0.05 Twin-close filter(0.94) v MA(1)-GARCH 1.295% [0.546, 2.040] p=0.9998 n=83
+1 q0.05 Twin-close filter(0.94) v GARCH 0.623% [-0.467, 1.633] p=0.8805 n=83
+1 q0.05 Twin-close filter(0.97) v EWMA(0.97) -0.794% [-1.944, 0.316] p=0.0809 n=83
+1 q0.05 Twin-close filter(0.995) v EWMA(0.995) -1.110% [-2.361, 0.189] p=0.0415 n=83
+1 q0.05 Twin-close filter(0.995) v MA(1)-GARCH 0.362% [-0.786, 1.384] p=0.7390 n=83
+1 q0.05 Twin-close filter(0.97) v GARCH -0.291% [-1.151, 0.535] p=0.2365 n=83
+1 q0.05 Twin-close filter(0.97) v Single-close filter(0.97) -0.382% [-1.097, 0.315] p=0.1555 n=83
+1 fz0.025 Twin-close filter(0.94) v EWMA(0.94) -0.253% [-0.644, 0.151] p=0.1053 n=83
+1 fz0.025 Twin-close filter(0.94) v Single-close filter(0.94) -0.169% [-0.399, 0.065] p=0.0768 n=83
+1 fz0.025 Twin-close filter(0.94) v MA(1)-GARCH 0.603% [0.228, 0.991] p=0.9985 n=83
+1 fz0.025 Twin-close filter(0.94) v GARCH 0.424% [-0.020, 0.923] p=0.9573 n=83
+1 fz0.025 Twin-close filter(0.97) v EWMA(0.97) -0.280% [-0.710, 0.171] p=0.1078 n=83
+1 fz0.025 Twin-close filter(0.995) v EWMA(0.995) -0.459% [-0.926, 0.062] p=0.0272 n=83
+1 fz0.025 Twin-close filter(0.995) v MA(1)-GARCH 0.099% [-0.609, 0.742] p=0.5979 n=83
+1 fz0.025 Twin-close filter(0.97) v GARCH 0.034% [-0.402, 0.518] p=0.5672 n=83
+1 fz0.025 Twin-close filter(0.97) v Single-close filter(0.97) -0.212% [-0.475, 0.038] p=0.0595 n=83
+5 qlike Twin-close filter(0.94) v EWMA(0.94) -0.095% [-0.502, 0.350] p=0.3431 n=79
+5 qlike Twin-close filter(0.94) v Single-close filter(0.94) -0.136% [-0.272, -0.004] p=0.0269 n=79
+5 qlike Twin-close filter(0.94) v MA(1)-GARCH 0.300% [-0.272, 0.847] p=0.8512 n=79
+5 qlike Twin-close filter(0.94) v GARCH 0.521% [-0.005, 1.011] p=0.9822 n=79
+5 qlike Twin-close filter(0.97) v EWMA(0.97) -0.051% [-0.344, 0.269] p=0.3806 n=79
+5 qlike Twin-close filter(0.995) v EWMA(0.995) -0.082% [-0.183, 0.022] p=0.0591 n=79
+5 qlike Twin-close filter(0.995) v MA(1)-GARCH -0.320% [-0.894, 0.260] p=0.1441 n=79
+5 qlike Twin-close filter(0.97) v GARCH 0.125% [-0.228, 0.458] p=0.7576 n=79
+5 qlike Twin-close filter(0.97) v Single-close filter(0.97) -0.128% [-0.213, -0.037] p=0.0010 n=79
+5 q0.01 Twin-close filter(0.94) v EWMA(0.94) -1.643% [-3.208, -0.023] p=0.0195 n=79
+5 q0.01 Twin-close filter(0.94) v Single-close filter(0.94) 0.211% [-0.648, 0.987] p=0.6916 n=79
+5 q0.01 Twin-close filter(0.94) v MA(1)-GARCH 3.201% [0.375, 6.130] p=0.9855 n=79
+5 q0.01 Twin-close filter(0.94) v GARCH 3.357% [-0.075, 6.798] p=0.9722 n=79
+5 q0.01 Twin-close filter(0.97) v EWMA(0.97) -1.418% [-2.577, -0.259] p=0.0076 n=79
+5 q0.01 Twin-close filter(0.995) v EWMA(0.995) -0.205% [-0.640, 0.258] p=0.1899 n=79
+5 q0.01 Twin-close filter(0.995) v MA(1)-GARCH -1.511% [-3.897, 0.836] p=0.1117 n=79
+5 q0.01 Twin-close filter(0.97) v GARCH 0.854% [-0.695, 2.336] p=0.8642 n=79
+5 q0.01 Twin-close filter(0.97) v Single-close filter(0.97) -0.195% [-0.717, 0.312] p=0.2243 n=79
+5 q0.05 Twin-close filter(0.94) v EWMA(0.94) -0.621% [-1.642, 0.456] p=0.1251 n=79
+5 q0.05 Twin-close filter(0.94) v Single-close filter(0.94) -0.199% [-0.608, 0.247] p=0.1873 n=79
+5 q0.05 Twin-close filter(0.94) v MA(1)-GARCH 1.226% [-0.401, 2.697] p=0.9461 n=79
+5 q0.05 Twin-close filter(0.94) v GARCH 1.284% [-0.763, 3.219] p=0.8940 n=79
+5 q0.05 Twin-close filter(0.97) v EWMA(0.97) -0.409% [-1.248, 0.427] p=0.1718 n=79
+5 q0.05 Twin-close filter(0.995) v EWMA(0.995) -0.217% [-0.509, 0.086] p=0.0737 n=79
+5 q0.05 Twin-close filter(0.995) v MA(1)-GARCH -0.660% [-2.135, 0.561] p=0.1716 n=79
+5 q0.05 Twin-close filter(0.97) v GARCH -0.124% [-1.509, 1.232] p=0.4312 n=79
+5 q0.05 Twin-close filter(0.97) v Single-close filter(0.97) -0.273% [-0.579, 0.069] p=0.0417 n=79
+5 fz0.025 Twin-close filter(0.94) v EWMA(0.94) -0.286% [-0.972, 0.389] p=0.2183 n=79
+5 fz0.025 Twin-close filter(0.94) v Single-close filter(0.94) -0.052% [-0.393, 0.309] p=0.3898 n=79
+5 fz0.025 Twin-close filter(0.94) v MA(1)-GARCH 0.771% [-0.381, 1.934] p=0.8961 n=79
+5 fz0.025 Twin-close filter(0.94) v GARCH 0.937% [-0.504, 2.356] p=0.8974 n=79
+5 fz0.025 Twin-close filter(0.97) v EWMA(0.97) -0.248% [-0.745, 0.240] p=0.1691 n=79
+5 fz0.025 Twin-close filter(0.995) v EWMA(0.995) -0.132% [-0.288, 0.040] p=0.0540 n=79
+5 fz0.025 Twin-close filter(0.995) v MA(1)-GARCH -0.697% [-1.738, 0.272] p=0.0916 n=79
+5 fz0.025 Twin-close filter(0.97) v GARCH 0.030% [-0.772, 0.804] p=0.5212 n=79
+5 fz0.025 Twin-close filter(0.97) v Single-close filter(0.97) -0.101% [-0.344, 0.168] p=0.2229 n=79
+10 qlike Twin-close filter(0.94) v EWMA(0.94) -0.001% [-0.540, 0.585] p=0.5222 n=74
+10 qlike Twin-close filter(0.94) v Single-close filter(0.94) -0.057% [-0.226, 0.101] p=0.2531 n=74
+10 qlike Twin-close filter(0.94) v MA(1)-GARCH 0.447% [-0.533, 1.391] p=0.8105 n=74
+10 qlike Twin-close filter(0.94) v GARCH 0.859% [0.294, 1.395] p=1.0000 n=74
+10 qlike Twin-close filter(0.97) v EWMA(0.97) -0.011% [-0.371, 0.386] p=0.4943 n=74
+10 qlike Twin-close filter(0.995) v EWMA(0.995) -0.045% [-0.126, 0.044] p=0.1568 n=74
+10 qlike Twin-close filter(0.995) v MA(1)-GARCH -0.634% [-1.522, 0.199] p=0.0811 n=74
+10 qlike Twin-close filter(0.97) v GARCH 0.183% [-0.213, 0.555] p=0.8191 n=74
+10 qlike Twin-close filter(0.97) v Single-close filter(0.97) -0.066% [-0.173, 0.040] p=0.1132 n=74
+10 q0.01 Twin-close filter(0.94) v EWMA(0.94) -0.684% [-3.031, 1.899] p=0.3097 n=74
+10 q0.01 Twin-close filter(0.94) v Single-close filter(0.94) -0.047% [-0.679, 0.668] p=0.4680 n=74
+10 q0.01 Twin-close filter(0.94) v MA(1)-GARCH 2.883% [-1.577, 6.948] p=0.9116 n=74
+10 q0.01 Twin-close filter(0.94) v GARCH 3.590% [-0.027, 7.477] p=0.9653 n=74
+10 q0.01 Twin-close filter(0.97) v EWMA(0.97) -0.095% [-2.065, 2.348] p=0.4968 n=74
+10 q0.01 Twin-close filter(0.995) v EWMA(0.995) 0.023% [-0.517, 0.661] p=0.5566 n=74
+10 q0.01 Twin-close filter(0.995) v MA(1)-GARCH -2.424% [-7.406, 2.160] p=0.1657 n=74
+10 q0.01 Twin-close filter(0.97) v GARCH 1.124% [-1.292, 3.514] p=0.8145 n=74
+10 q0.01 Twin-close filter(0.97) v Single-close filter(0.97) -0.049% [-0.561, 0.526] p=0.4532 n=74
+10 q0.05 Twin-close filter(0.94) v EWMA(0.94) -0.626% [-1.882, 0.688] p=0.1725 n=74
+10 q0.05 Twin-close filter(0.94) v Single-close filter(0.94) -0.073% [-0.518, 0.474] p=0.4112 n=74
+10 q0.05 Twin-close filter(0.94) v MA(1)-GARCH 1.997% [0.348, 3.635] p=0.9928 n=74
+10 q0.05 Twin-close filter(0.94) v GARCH 1.952% [0.006, 3.905] p=0.9748 n=74
+10 q0.05 Twin-close filter(0.97) v EWMA(0.97) -0.488% [-1.421, 0.510] p=0.1672 n=74
+10 q0.05 Twin-close filter(0.995) v EWMA(0.995) -0.240% [-0.556, 0.077] p=0.0711 n=74
+10 q0.05 Twin-close filter(0.995) v MA(1)-GARCH -1.230% [-2.966, 0.488] p=0.0891 n=74
+10 q0.05 Twin-close filter(0.97) v GARCH 0.007% [-1.099, 1.220] p=0.5287 n=74
+10 q0.05 Twin-close filter(0.97) v Single-close filter(0.97) -0.149% [-0.500, 0.274] p=0.2365 n=74
+10 fz0.025 Twin-close filter(0.94) v EWMA(0.94) -0.266% [-1.342, 0.875] p=0.3327 n=74
+10 fz0.025 Twin-close filter(0.94) v Single-close filter(0.94) -0.075% [-0.488, 0.387] p=0.3983 n=74
+10 fz0.025 Twin-close filter(0.94) v MA(1)-GARCH 1.069% [-0.299, 2.298] p=0.9498 n=74
+10 fz0.025 Twin-close filter(0.94) v GARCH 1.414% [-0.140, 3.022] p=0.9575 n=74
+10 fz0.025 Twin-close filter(0.97) v EWMA(0.97) -0.233% [-0.938, 0.612] p=0.2964 n=74
+10 fz0.025 Twin-close filter(0.995) v EWMA(0.995) -0.070% [-0.263, 0.142] p=0.2584 n=74
+10 fz0.025 Twin-close filter(0.995) v MA(1)-GARCH -1.118% [-3.115, 0.800] p=0.1312 n=74
+10 fz0.025 Twin-close filter(0.97) v GARCH 0.144% [-0.552, 0.907] p=0.6377 n=74
+10 fz0.025 Twin-close filter(0.97) v Single-close filter(0.97) -0.045% [-0.292, 0.247] p=0.3797 n=74
+
+Oct on
+1 qlike -0.035% [-0.246, 0.180] p=0.3756 n=57
+1 q0.01 -0.900% [-1.808, 0.159] p=0.0259 n=57
+1 fz0.025 -0.182% [-0.553, 0.248] p=0.1913 n=57
+5 qlike 0.177% [-0.313, 0.671] p=0.7568 n=53
+5 q0.01 -1.011% [-2.878, 0.887] p=0.1511 n=53
+5 fz0.025 0.065% [-0.754, 0.806] p=0.5454 n=53
+
+MCS p-values (in the 90% set if >=0.10)
+                               1                            5                            10                      
+                            qlike  q0.01  q0.05 fz0.025  qlike  q0.01  q0.05 fz0.025  qlike  q0.01  q0.05 fz0.025
+EWMA(0.94)                  0.002  0.008  0.002   0.054  0.146  0.001  0.014   0.014  0.181  0.106  0.007   0.024
+EWMA(0.97)                  0.334  0.344  0.534   0.531  0.888  0.046  0.632   0.450  0.809  0.418  0.288   0.367
+EWMA(0.995)                 0.248  0.521  0.227   0.531  0.913  0.790  0.697   0.671  0.809  0.684  0.920   0.936
+GARCH                       0.619  0.845  0.823   0.970  0.913  0.543  0.632   0.450  0.809  0.472  0.374   0.444
+GJR-GARCH                   0.477  0.770  0.534   0.602  0.913  0.543  0.382   0.450  0.791  0.416  0.288   0.335
+HAR on range                0.334  1.000  0.823   0.970  0.913  1.000  1.000   1.000  0.809  1.000  1.000   1.000
+MA(1)-GARCH                 0.853  0.899  1.000   1.000  0.888  0.543  0.632   0.450  0.694  0.518  0.374   0.444
+Open-to-open EWMA           0.001  0.000  0.000   0.001  0.000  0.001  0.000   0.007  0.000  0.020  0.000   0.001
+Range EWMA                  0.037  0.170  0.219   0.236  0.913  0.790  0.737   0.881  0.809  0.575  0.999   0.936
+Roll-corrected EWMA         0.001  0.000  0.000   0.001  0.016  0.037  0.023   0.057  0.006  0.109  0.000   0.049
+Single-close filter(0.94)   0.037  0.039  0.079   0.236  0.037  0.046  0.068   0.095  0.012  0.043  0.002   0.042
+Single-close filter(0.97)   0.334  0.521  0.698   0.602  0.416  0.180  0.632   0.450  0.694  0.191  0.288   0.335
+Single-close filter(0.995)  0.619  0.770  0.823   0.759  0.913  0.790  0.697   0.671  0.809  0.684  0.920   0.936
+Twin-close filter(0.94)     0.347  0.170  0.534   0.531  0.146  0.079  0.182   0.268  0.008  0.106  0.026   0.099
+Twin-close filter(0.97)     0.853  0.845  0.823   0.970  0.888  0.330  0.697   0.538  0.706  0.338  0.374   0.373
+Twin-close filter(0.995)    1.000  0.899  0.823   0.970  1.000  0.790  0.697   0.881  1.000  0.684  0.999   0.936
+
+Slope of next-day NSE return on today's NSE-BSE gap
+auction pre b -0.424 [-0.593, -0.256] R2 0.04% n 512
+auction Aug-4Dec b -0.524 [-0.656, -0.345] R2 1.54% n 85
+auction Aug-Sep b -0.595 [-0.723, -0.404] R2 3.24% n 42
+auction Oct-4Dec b -0.361 [-0.659, -0.036] R2 0.39% n 43
+auction Dec7 on b -0.669 [-0.769, -0.566] R2 1.69% n 14
+control pre b -0.211 [-0.326, -0.099] R2 0.02% n 512
+control Aug-4Dec b -0.284 [-0.490, -0.095] R2 0.03% n 85
+control Aug-Sep b -0.368 [-0.699, -0.090] R2 0.06% n 42
+control Oct-4Dec b -0.187 [-0.455, 0.054] R2 0.01% n 43
+control Dec7 on b -0.503 [-0.984, 0.141] R2 0.08% n 14
+next-day bp by gap quintile {1: 17.5, 2: 11.2, 3: -1.6, 4: -5.2, 5: -21.4} 1-5 38.9 [22.7 54.9]
+
+Portfolios, raw returns
+equal weight 193 A vol 1.06% A 3.92 [-4.38,12.57] dN 0.10 [0.02,0.19] dB -0.09 [-0.18,-0.00] G 0.01 [0.01,0.02]
+equal weight 193 B vol 0.87% A 9.37 [-12.73,31.92] dN 0.64 [-1.04,2.77] dB 0.85 [-0.59,2.50] G 1.65 [0.72,3.37]
+turnover weight 193 A vol 1.00% A 2.07 [-6.62,10.87] dN 0.09 [-0.01,0.19] dB -0.08 [-0.18,0.03] G 0.01 [0.01,0.02]
+turnover weight 193 B vol 0.82% A 6.71 [-18.57,32.01] dN 0.53 [-1.28,2.39] dB 1.04 [-0.56,3.02] G 1.83 [0.70,4.11]
+random 1 A vol 1.97% A 1.35 [-1.61,4.17] dN 0.11 [0.07,0.14] dB 0.04 [-0.00,0.08] G 0.14 [0.13,0.16]
+random 1 B vol 1.89% A -5.82 [-12.42,1.42] dN 2.51 [0.98,4.38] dB 2.24 [1.48,3.18] G 4.72 [3.00,6.85]
+random 5 A vol 1.31% A 2.79 [-2.95,8.61] dN 0.11 [0.04,0.17] dB -0.03 [-0.10,0.03] G 0.07 [0.06,0.08]
+random 5 B vol 1.15% A 2.26 [-10.39,15.45] dN 1.56 [0.12,3.37] dB 1.64 [0.77,2.65] G 3.25 [1.92,5.08]
+long-short 5+5 A vol 1.05% A 0.01 [-1.41,1.39] dN 0.10 [0.06,0.14] dB 0.10 [0.06,0.13] G 0.20 [0.18,0.21]
+long-short 5+5 B vol 1.05% A -9.20 [-13.40,-5.16] dN 3.16 [1.64,4.83] dB 2.53 [1.64,3.44] G 5.58 [3.82,7.63]
+random 10 A vol 1.19% A 3.44 [-3.66,10.36] dN 0.10 [0.02,0.18] dB -0.05 [-0.13,0.02] G 0.05 [0.04,0.05]
+random 10 B vol 1.02% A 4.80 [-11.35,21.76] dN 1.19 [-0.30,3.09] dB 1.37 [0.24,2.75] G 2.64 [1.48,4.60]
+long-short 10+10 A vol 0.75% A 0.25 [-1.29,1.66] dN 0.07 [0.03,0.11] dB 0.12 [0.09,0.16] G 0.19 [0.18,0.20]
+long-short 10+10 B vol 0.75% A -9.67 [-14.01,-5.73] dN 2.99 [1.44,4.83] dB 2.69 [2.00,3.43] G 5.56 [3.79,7.62]
+random 25 A vol 1.11% A 3.81 [-4.34,11.41] dN 0.10 [0.02,0.19] dB -0.07 [-0.16,0.01] G 0.03 [0.02,0.03]
+random 25 B vol 0.93% A 7.14 [-11.79,26.50] dN 0.99 [-0.63,3.00] dB 1.00 [-0.27,2.60] G 2.10 [1.05,3.88]
+long-short 25+25 A vol 0.47% A -0.02 [-1.34,1.33] dN 0.10 [0.06,0.13] dB 0.10 [0.06,0.14] G 0.19 [0.18,0.21]
+long-short 25+25 B vol 0.47% A -8.93 [-13.31,-4.74] dN 3.17 [1.61,4.96] dB 2.52 [1.73,3.37] G 5.57 [3.76,7.77]
+random 50 A vol 1.08% A 3.71 [-4.57,11.94] dN 0.10 [0.02,0.20] dB -0.09 [-0.18,-0.00] G 0.02 [0.01,0.02]
+random 50 B vol 0.90% A 8.31 [-13.09,30.30] dN 0.81 [-0.87,2.83] dB 0.91 [-0.46,2.46] G 1.86 [0.87,3.63]
+long-short 50+50 A vol 0.34% A 0.29 [-1.20,1.68] dN 0.10 [0.07,0.14] dB 0.09 [0.06,0.13] G 0.19 [0.18,0.20]
+long-short 50+50 B vol 0.34% A -9.05 [-13.31,-4.92] dN 2.81 [1.30,4.56] dB 2.73 [1.93,3.59] G 5.39 [3.65,7.43]
+
+Rupee gap on stock-futures open interest
+all open positions, crore, mean per day
+       gap       val
+R                  
+A   211.8  520743.4
+B  1139.7  519622.1
+C   945.9  526021.1
+median per day {'A': 197.0, 'B': 856.6, 'C': 956.9}
+on expiry days
+               gap      val
+TradDt                    
+2026-01-27   26.2  41698.9
+2026-02-24   20.9  49423.7
+2026-03-30   15.3  35562.2
+2026-04-28   17.3  43761.9
+2026-05-26   13.2  43293.1
+2026-06-30   21.3  51743.0
+2026-07-28   18.2  45459.9
+2026-08-25  115.4  43676.7
+2026-09-29  168.6  47591.5
+2026-10-27   87.7  42660.7
+2026-11-23   68.8  54023.0
+
+Gap variance by day, top 12, as multiple of regime median
+ 2026-09-18    23.4
+2026-08-31    21.6
+2026-08-03     9.4
+2026-11-30     7.6
+2026-09-29     7.4
+2026-08-04     7.0
+2026-08-27     6.1
+2026-08-06     4.0
+2026-08-12     3.7
+2026-08-05     3.7
+2026-10-23     3.6
+2026-08-07     3.2
+index-flow days share of gap variance 0.33184739316198714 days 5 DatetimeIndex(['2026-08-31', '2026-09-04', '2026-09-18', '2026-09-29',
+               '2026-11-30'],
+              dtype='datetime64[us]', freq=None)
+log gap variance trend per day -0.010825049929626641 [-0.01880842 -0.00319589] half-life days 64.03177676464095
