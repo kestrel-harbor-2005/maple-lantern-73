@@ -1,6 +1,6 @@
-# Two Prices, One Value: Auction Noise and Risk Measurement in Indian Equities
+# Replication code
 
-Code for the paper. All data are public daily files from NSE and BSE; the first script downloads them (about 1.4 GB).
+All data are public daily files from NSE and BSE; the first script downloads them (about 1.4 GB).
 
 Needs Python 3.10+ with the packages in `requirements.txt`. Run in this order, from this folder:
 
